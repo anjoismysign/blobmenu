@@ -17,10 +17,10 @@ public record PlayerHandler(Player player) {
         menu.forEach(menuItem -> {
             String identifier = menuItem.getTranslatableItem();
             @Nullable TranslatableItem translatableItem = TranslatableItem.by(identifier);
-            if (translatableItem == null){
-                BlobMenu.getInstance().getLogger().severe("'"+identifier+"' TranslatableItem doesn't exist. In /plugins/BlobMenu/config.yml");
+            if (translatableItem != null){
                 return;
             }
+            BlobMenu.getInstance().getLogger().severe("'"+identifier+"' TranslatableItem doesn't exist. In /plugins/BlobMenu/config.yml");
         });
         PlayerMenu playerMenu = new PlayerMenu(new HashSet<>());
         menu.forEach(menuItem->{

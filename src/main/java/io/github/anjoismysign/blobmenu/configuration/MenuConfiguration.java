@@ -12,6 +12,7 @@ public class MenuConfiguration {
     }
 
     private boolean tinyDebug;
+    private boolean useProfileAPI;
     private long loadDelay;
     private List<MenuItem> menu;
 
@@ -21,6 +22,14 @@ public class MenuConfiguration {
 
     public void setTinyDebug(boolean tinyDebug) {
         this.tinyDebug = tinyDebug;
+    }
+
+    public boolean isUseProfileAPI() {
+        return useProfileAPI;
+    }
+
+    public void setUseProfileAPI(boolean useProfileAPI) {
+        this.useProfileAPI = useProfileAPI;
     }
 
     public long getLoadDelay() {
